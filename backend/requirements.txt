@@ -1,0 +1,42 @@
+# ================================================================== #
+#  职业规划陪伴助手 — 后端依赖清单
+#  安装命令：pip install -r requirements.txt
+# ================================================================== #
+
+# --- Web 框架 ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0     # ASGI 服务器，支持 WebSocket 和热重载
+
+# --- LangChain / LangGraph 核心 ---
+langchain==0.2.6
+langchain-community==0.2.6
+langgraph==0.1.19             # Multi-Agent 状态图框架
+langchain-openai==0.1.13      # 兼容 OpenAI 接口（阿里百炼使用该适配层）
+
+# --- 数据库 ---
+sqlalchemy==2.0.30            # ORM 框架
+psycopg2-binary==2.9.9        # PostgreSQL 驱动
+alembic==1.13.1               # 数据库迁移工具
+
+# --- 向量数据库 ---
+chromadb==0.5.3               # 本地向量存储（长时记忆）
+
+# --- 数据校验 ---
+pydantic>=2.7.4,<3.0.0
+pydantic-settings>=2.3.1      # 从 .env 加载配置
+
+# --- 工具库 ---
+python-dotenv==1.0.1          # 加载 .env 环境变量
+python-multipart==0.0.9       # 支持文件上传（简历 PDF 解析）
+httpx==0.27.0                 # 异步 HTTP 客户端
+tenacity==8.3.0               # 重试装饰器（LLM 调用降级）
+
+# --- 认证 ---
+python-jose[cryptography]>=3.3.0   # JWT 签发与验证
+passlib[bcrypt]>=1.7.4             # 密码哈希（bcrypt）
+
+# --- PDF 解析 ---
+pymupdf>=1.24.0                    # PDF/简历文本提取
+
+# --- 文本处理 ---
+tiktoken==0.7.0               # Token 计数（控制上下文长度）

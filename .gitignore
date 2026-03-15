@@ -1,0 +1,33 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+.env
+.venv/
+venv/
+
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Project runtime data
+backend/chroma_db/
+backend/uploads/
+backend/career_companion.db
+frontend/.next/
+
+# Build artifacts
+*.tsbuildinfo
